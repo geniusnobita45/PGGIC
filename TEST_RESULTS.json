@@ -1,0 +1,37 @@
+{
+  "manifest": {
+    "frameCount": 300,
+    "format": "webp"
+  },
+  "browser": {
+    "desktop": {
+      "initial_frame": 0,
+      "cache_limit": 18,
+      "startup_max_frame": 48,
+      "horizontal_overflow": 0
+    },
+    "tablet": {
+      "initial_frame": 0,
+      "cache_limit": 18,
+      "startup_max_frame": 48,
+      "horizontal_overflow": 0
+    },
+    "mobile": {
+      "initial_frame": 0,
+      "cache_limit": 10,
+      "startup_max_frame": 32,
+      "horizontal_overflow": 0
+    },
+    "reduced_motion": {
+      "representative_frame": 149
+    }
+  },
+  "content_validation": {
+    "branding": "PGGIC Nauranga",
+    "legacy_brand_found": false,
+    "desktop_navigation": true,
+    "desktop_enquiry_modal": true,
+    "mobile_navigation": true,
+    "representative_image_notice": true
+  }
+}

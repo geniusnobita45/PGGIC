@@ -1,0 +1,8 @@
+{
+  "name": "PGGIC Nauranga",
+  "description": "Public-information website concept for Pandit Guru Prasad Gaya Prasad Inter College, Nauranga, with a 300-frame scroll-controlled learning journey.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

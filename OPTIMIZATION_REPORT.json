@@ -1,0 +1,11 @@
+{
+  "frame_count": 300,
+  "first_frame": "frame_0000.webp",
+  "last_frame": "frame_0299.webp",
+  "resolution": "1920x1080",
+  "format": "WebP",
+  "encoding_quality": 92,
+  "original_frames_bytes": 279776578,
+  "optimized_frames_bytes": 45488634,
+  "reduction_percent": 83.74
+}

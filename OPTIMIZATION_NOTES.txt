@@ -1,0 +1,21 @@
+Optimized PGGIC Nauranga Scroll Website Package
+==============================================
+
+Frame count: 300
+Frame numbering: frame_0000.webp through frame_0299.webp
+Resolution: 1920x1080 for every frame
+Frame rate represented by sequence: 30 fps
+Encoding: high-quality WebP, quality 92
+Frames removed: none
+
+Purpose:
+The package uses visually high-quality web-delivery WebP frames to keep the complete animation practical to download. It retains the full sequence, resolution, aspect ratio and numerical order.
+
+Loading behavior:
+- Opening frames are loaded first.
+- Nearby frames are prefetched according to scroll direction.
+- Distant decoded frames are evicted from memory.
+- All 300 files remain available for forward and reverse playback.
+
+Important:
+The optimized frames are visually near-lossless but are not mathematically pixel-identical to the original lossless source frames. The website content has been updated for PGGIC Nauranga using the supplied public profiles. Official photographs and session-specific college details still require direct approval before public launch.

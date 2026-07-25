@@ -1,0 +1,32 @@
+{
+  "name": "pggic-nauranga-scroll-experience",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "manifest": "node scripts/generate-manifest.mjs",
+    "predev": "npm run manifest",
+    "dev": "vite",
+    "prebuild": "npm run manifest",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "test": "python3 tests/integration_e2e.py",
+    "dev:local": "node scripts/local-dev-server.mjs",
+    "test:local": "python3 tests/integration_e2e.py"
+  },
+  "dependencies": {
+    "lucide-react": "^0.468.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.0.0",
+    "@types/node": "^22.14.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "@vitejs/plugin-react": "^4.3.4",
+    "tailwindcss": "^4.0.0",
+    "typescript": "~5.8.2",
+    "vite": "^6.2.0"
+  }
+}

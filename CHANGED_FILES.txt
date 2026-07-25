@@ -1,0 +1,26 @@
+PGGIC Nauranga content integration
+===================================
+
+- src/data/schoolData.ts
+- src/components/Header.tsx
+- src/components/Footer.tsx
+- src/components/AdmissionsBanner.tsx
+- src/components/ApplyModal.tsx
+- src/components/ProspectusModal.tsx
+- src/components/VirtualTourModal.tsx
+- src/views/HomePage.tsx
+- src/views/AboutUsPage.tsx
+- src/views/AcademicsPage.tsx
+- src/views/AdmissionsPage.tsx
+- src/views/CampusLifePage.tsx
+- src/views/FacilitiesGalleryPage.tsx
+- src/views/ContactUsPage.tsx
+- scripts/build-standalone.mjs
+- index.html
+- package.json
+- metadata.json
+- README.md
+- CONTENT_SOURCES.md
+- TEST_REPORT.md
+- TEST_RESULTS.json
+- OPTIMIZATION_NOTES.txt
