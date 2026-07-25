@@ -205,8 +205,8 @@ export class FrameSequencePlayer {
 
     if (this.rafId) cancelAnimationFrame(this.rafId);
     if (this.idlePrefetchHandle !== null) {
-      if ('cancelIdleCallback' in window) window.cancelIdleCallback(this.idlePrefetchHandle);
-      else window.clearTimeout(this.idlePrefetchHandle);
+      if ('cancelIdleCallback' in window) (window as any).cancelIdleCallback(this.idlePrefetchHandle);
+      else clearTimeout(this.idlePrefetchHandle);
     }
 
     for (const entry of this.cache.values()) this.closeDecodedSource(entry.source);
@@ -602,14 +602,14 @@ export class FrameSequencePlayer {
     };
 
     if (this.idlePrefetchHandle !== null) {
-      if ('cancelIdleCallback' in window) window.cancelIdleCallback(this.idlePrefetchHandle);
-      else window.clearTimeout(this.idlePrefetchHandle);
+      if ('cancelIdleCallback' in window) (window as any).cancelIdleCallback(this.idlePrefetchHandle);
+      else clearTimeout(this.idlePrefetchHandle);
     }
 
     if ('requestIdleCallback' in window) {
-      this.idlePrefetchHandle = window.requestIdleCallback(enqueueFarFrames, { timeout: 500 });
+      this.idlePrefetchHandle = (window as any).requestIdleCallback(enqueueFarFrames, { timeout: 500 });
     } else {
-      this.idlePrefetchHandle = window.setTimeout(enqueueFarFrames, 80);
+      this.idlePrefetchHandle = setTimeout(enqueueFarFrames, 80) as any;
     }
 
     this.prunePrefetchQueue();
@@ -683,8 +683,8 @@ export class FrameSequencePlayer {
         this.smoothFrame = nextTarget;
         this.prefetchQueue.clear();
         if (this.idlePrefetchHandle !== null) {
-          if ('cancelIdleCallback' in window) window.cancelIdleCallback(this.idlePrefetchHandle);
-          else window.clearTimeout(this.idlePrefetchHandle);
+          if ('cancelIdleCallback' in window) (window as any).cancelIdleCallback(this.idlePrefetchHandle);
+          else clearTimeout(this.idlePrefetchHandle);
           this.idlePrefetchHandle = null;
         }
       }
